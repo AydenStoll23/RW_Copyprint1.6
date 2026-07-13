@@ -1,0 +1,42 @@
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Laboratory - 복사본\Source\obj\Debug\Copyprint.csproj.CoreCompileInputs.cache
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Laboratory - 복사본\Assemblies\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Laboratory - 복사본\Assemblies\Copyprint.pdb
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Laboratory - 복사본\Source\obj\Debug\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Laboratory - 복사본\Source\obj\Debug\Copyprint.pdb
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\Assemblies\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\Assemblies\Copyprint.pdb
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\Source\obj\Debug\Copyprint.csprojResolveAssemblyReference.cache
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\Source\obj\Debug\Copyprint.csproj.CoreCompileInputs.cache
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\Source\obj\Debug\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\Source\obj\Debug\Copyprint.pdb
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.1\Source\obj\Debug\Copyprint.csprojAssemblyReference.cache
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.1\Source\obj\Debug\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.1\Source\obj\Debug\Copyprint.pdb
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.1\Assemblies\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.1\Assemblies\Copyprint.pdb
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.1\Source\obj\Debug\Copyprint.csproj.CopyComplete
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.2\Assemblies\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.2\Assemblies\Copyprint.pdb
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.2\Source\obj\Debug\Copyprint.csprojAssemblyReference.cache
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.2\Source\obj\Debug\Copyprint.csproj.CoreCompileInputs.cache
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.2\Source\obj\Debug\Copyprint.dll
+E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld\Mods\Copyprint\1.2\Source\obj\Debug\Copyprint.pdb
+D:\Steam\steamapps\workshop\content\294100\1711853199\1.5\Source\obj\Debug\Copyprint.csproj.AssemblyReference.cache
+D:\Steam\steamapps\workshop\content\294100\1711853199\1.5\Source\obj\Debug\Copyprint.csproj.CoreCompileInputs.cache
+D:\Steam\steamapps\workshop\content\294100\1711853199\1.5\Source\obj\Debug\Copyprint.dll
+D:\Steam\steamapps\workshop\content\294100\1711853199\1.5\Source\obj\Debug\Copyprint.pdb
+D:\Steam\steamapps\workshop\content\294100\1711853199\1.5\Assemblies\Copyprint.dll
+D:\Steam\steamapps\workshop\content\294100\1711853199\1.5\Assemblies\Copyprint.pdb
+D:\Steam\steamapps\common\RimWorld\Mods\Copyprint\1.5\Assemblies\Copyprint.dll
+D:\Steam\steamapps\common\RimWorld\Mods\Copyprint\1.5\Assemblies\Copyprint.pdb
+D:\Steam\steamapps\common\RimWorld\Mods\Copyprint\1.5\Source\obj\Debug\Copyprint.csproj.AssemblyReference.cache
+D:\Steam\steamapps\common\RimWorld\Mods\Copyprint\1.5\Source\obj\Debug\Copyprint.csproj.CoreCompileInputs.cache
+D:\Steam\steamapps\common\RimWorld\Mods\Copyprint\1.5\Source\obj\Debug\Copyprint.dll
+D:\Steam\steamapps\common\RimWorld\Mods\Copyprint\1.5\Source\obj\Debug\Copyprint.pdb
+C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3415618239\1.5\Assemblies\Copyprint.dll
+C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3415618239\1.5\Assemblies\Copyprint.pdb
+C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3415618239\1.5\Source\obj\Debug\Copyprint.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3415618239\1.5\Source\obj\Debug\Copyprint.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3415618239\1.5\Source\obj\Debug\Copyprint.csproj.Up2Date
+C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3415618239\1.5\Source\obj\Debug\Copyprint.dll
+C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3415618239\1.5\Source\obj\Debug\Copyprint.pdb

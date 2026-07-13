@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Copyprint</name>
+	<author>NukaFrog, Zhuma, AlphaHawk59</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<packageId>Solaris.Copyprint</packageId>
+	<description>
+&lt;b&gt;Updated for 1.6: By AlphaHawk59&lt;/b&gt;
+	</description>
+
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+	</loadAfter>
+</ModMetaData>
