@@ -341,7 +341,7 @@ namespace Copyprint
                 Init(copyprint.def.entityDefToBuild as TerrainDef, copyprint.Position, origin);
             else if (copyprint is Blueprint_Build)
                 Init(copyprint.def.entityDefToBuild as ThingDef, (copyprint as Blueprint_Build).stuffToUse, copyprint.Position, copyprint.Rotation, origin);
-            else if (copyprint is Blueprint_Build)
+            else if (copyprint is Blueprint_Install)
                 Init(copyprint.def.entityDefToBuild as ThingDef, (copyprint as Blueprint_Install).MiniToInstallOrBuildingToReinstall.Stuff, copyprint.Position, copyprint.Rotation, origin);
         }
 
