@@ -89,7 +89,7 @@ namespace Copyprint
             {
                 if ((cell + origin).InBounds(Map))
                 {
-                    List<Thing> destroyTargetList = (cell + origin).GetThingList(Map);
+                    List<Thing> destroyTargetList = (cell + origin).GetThingList(Map).ToList();
                     for (int index = 0; index < destroyTargetList.Count; index++)
                     {
                         var thing = destroyTargetList[index];
@@ -143,7 +143,7 @@ namespace Copyprint
                             }
                             if (item._qualityCategory != QualityCategory.Normal)
                             {
-                                thing.TryGetComp<CompQuality>().SetQuality(item._qualityCategory, ArtGenerationContext.Colony);
+                                thing.TryGetComp<CompQuality>()?.SetQuality(item._qualityCategory, ArtGenerationContext.Colony);
                             }
                             GenSpawn.Spawn(thing, item.Position + origin, Map, item._rotation, WipeMode.Vanish, false);
                             somethingSucceeded = true;
