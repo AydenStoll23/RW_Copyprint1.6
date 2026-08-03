@@ -89,7 +89,7 @@ namespace Copyprint
             {
                 if ((cell + origin).InBounds(Map))
                 {
-                    List<Thing> destroyTargetList = (cell + origin).GetThingList(Map);
+                    List<Thing> destroyTargetList = (cell + origin).GetThingList(Map).ToList();
                     for (int index = 0; index < destroyTargetList.Count; index++)
                     {
                         var thing = destroyTargetList[index];
