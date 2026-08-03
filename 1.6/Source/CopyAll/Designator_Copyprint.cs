@@ -143,7 +143,7 @@ namespace Copyprint
                             }
                             if (item._qualityCategory != QualityCategory.Normal)
                             {
-                                thing.TryGetComp<CompQuality>().SetQuality(item._qualityCategory, ArtGenerationContext.Colony);
+                                thing.TryGetComp<CompQuality>()?.SetQuality(item._qualityCategory, ArtGenerationContext.Colony);
                             }
                             GenSpawn.Spawn(thing, item.Position + origin, Map, item._rotation, WipeMode.Vanish, false);
                             somethingSucceeded = true;
